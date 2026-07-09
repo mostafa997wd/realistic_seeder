@@ -1,5 +1,7 @@
 # realistic_seeder
 
+Created by Mostafa Jomaa.
+
 A small Python tool that reads an SQL schema, generates realistic fake rows, and writes them back as SQL INSERT statements.
 
 It supports:
