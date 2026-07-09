@@ -1,0 +1,10 @@
+INSERT INTO users (id, name, email) VALUES (1, 'John Doe', 'john.doe@example.com');
+INSERT INTO users (id, name, email) VALUES (2, 'Jane Smith', 'jane.smith@sample.org');
+INSERT INTO users (id, name, email) VALUES (3, 'Michael Johnson', 'alexander.williams@domain.net');
+INSERT INTO users (id, name, email) VALUES (4, 'Emily Davis', 'samantha.jones@site.co');
+INSERT INTO users (id, name, email) VALUES (5, 'William Anderson', 'michael.brown@world.info');
+INSERT INTO orders (id, user_id, total) VALUES (1, 3, 16);
+INSERT INTO orders (id, user_id, total) VALUES (2, 1, 16);
+INSERT INTO orders (id, user_id, total) VALUES (3, 4, 89);
+INSERT INTO orders (id, user_id, total) VALUES (4, 5, 72);
+INSERT INTO orders (id, user_id, total) VALUES (5, 3, 64);
